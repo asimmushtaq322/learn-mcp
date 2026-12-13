@@ -42,6 +42,9 @@ Verified results:
 - `npm test` (`vp test --run`) → **4 / 4 tests passed** (tool annotations, KV create/list/get/delete lifecycle, recoverable missing-ID errors + enum rejection, and 10 concurrent `create_note` calls)
 - `npm run build` (`cf build`) → **Passed (115 modules bundled)**
 - `npm run deploy` (`cf deploy`) → **Live at `https://learn-mcp-step-02.asimmushtaq322.workers.dev/mcp`**
+- Verified live in **ChatGPT**: `create_note` saved `[bfac5479]` (`Karachi Foods`, `call`) into Cloudflare Workers KV (`list_notes` confirmed it persisted):
+
+![ChatGPT calling create_note on the live Step 02 MCP server](./chatgpt.png)
 
 ### 5 Natural Prompts to Test Tool Selection in ChatGPT / Claude
 Try these without naming any tool:
