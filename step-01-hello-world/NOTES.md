@@ -137,6 +137,6 @@ npm run deploy       # build and deploy to *.workers.dev
 
 ## 5. Reflection
 
-- **What I learned:** _(please review/personalize)_ How a stateless remote MCP server works on Cloudflare Workers using `createMcpHandler` and a fresh `McpServer` per request so concurrent users never share state.
-- **What was hard and how I got past it:** _(please review/personalize)_ Updating Node.js to `24.22.3`, fixing the `403` `Host` header check in local Vitest tests, and activating the `workers.dev` subdomain when Cloudflare's old onboarding link returned 404.
-- **What I will learn next on my own:** _(please review/personalize)_ Testing this same deployed `/mcp` server in Claude (`claude.png`) and moving into Step 02 to build a multi-tool Notes server backed by Workers KV.
+- **What I learned:** How a stateless remote MCP server works on Cloudflare Workers using `createMcpHandler` and a fresh `McpServer` per request so concurrent users never share state.
+- **What was hard and how I got past it:** Updating Node.js to `24.22.3`, fixing the `403` `Host` header check in local Vitest tests, and activating the `workers.dev` subdomain when Cloudflare's old onboarding link returned 404.
+- **What I will learn next on my own:** Moving into Step 02 to design a multi-tool Notes server backed by Cloudflare Workers KV, and testing my servers across both ChatGPT and Claude.
