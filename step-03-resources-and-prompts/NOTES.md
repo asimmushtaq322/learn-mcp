@@ -93,7 +93,12 @@ Start `npm run dev` inside `step-03-resources-and-prompts/`, then in two termina
 ## Client Support & Testing Notes
 
 - **MCP Inspector (`npx @modelcontextprotocol/inspector`):** Shows all 3 tabs (**Tools**, **Resources** including `note://{id}` template, and **Prompts** including `summarize_notes`).
-- **ChatGPT & Claude:** Custom MCP server connectors vary in how they display **Resources** and **Prompts** in their UI; keeping all 4 **Tools** ensures both clients can always create, list, read, and delete notes while `resources/*` and `prompts/*` work directly over MCP.
+- **ChatGPT (custom MCP server):** Tested live against `https://learn-mcp-step-03.asimmushtaq322.workers.dev/mcp` (`chatgpt.png` & `chatgpt-2.png`). ChatGPT called `create_note` (saving note **`e9c1da0c`** for `Lahore Traders`, `pricing`), `list_notes`, and `get_note` seamlessly to generate the pricing summary. Live `resources/list` and `resources/read` (`note://e9c1da0c`) were then verified directly against the server and returned the note created by ChatGPT. ChatGPT's custom MCP connector UI focuses on tools and does not expose separate `resources/*` or `prompts/*` pickers in the chat composer yet, which confirms why keeping the 4 tools alongside resources and prompts is essential.
+- **Claude (`claude.ai` / Claude Desktop):** Not captured in this run (`chatgpt.png` and `chatgpt-2.png` verify live ChatGPT execution).
+
+![ChatGPT calling create_note on Step 03](./chatgpt.png)
+
+![ChatGPT listing and summarizing notes on Step 03](./chatgpt-2.png)
 
 ---
 
